@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Gizli bilgiler ve kişisel veriler (asla yüklemeyin)
+.env
+.env.*
+!.env.example
+config.yaml
+devices.json
+token
+*.token
+audit*.jsonl
+*.log
+
+# İmzalama anahtarları
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+
+# Derleme çıktıları (APK prototiptir; depoya eklenmez)
+*.apk
+*.aab
+node_modules/
+mobile/dist-app/
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/build/
+
+# Editör / işletim sistemi
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

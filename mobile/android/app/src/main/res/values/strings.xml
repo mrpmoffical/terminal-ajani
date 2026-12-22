@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Terminal Ajanı</string>
+    <string name="title_activity_main">Terminal Ajanı</string>
+    <string name="package_name">com.terminalajani.app</string>
+    <string name="custom_url_scheme">com.terminalajani.app</string>
+</resources>
