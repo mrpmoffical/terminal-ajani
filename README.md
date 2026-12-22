@@ -13,8 +13,6 @@ Kullanmadan önce bilmeniz gerekenler:
 
 ## Ekran görüntüleri
 
-Görüntüleri demo modunda, örnek donanım verileri ve sahte bir yapay zekâ yanıtıyla aldım. Eşleştirme QR'ını bulanıklaştırdım.
-
 Telefon uygulaması (prototip):
 
 | Eşleştirme | Onay | Yanıt |
